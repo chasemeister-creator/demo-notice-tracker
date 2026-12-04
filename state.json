@@ -1,20 +1,4 @@
 {
- "2025-19713": {
-  "agency_names": "Environmental Protection Agency",
-  "document_number": "2025-19713",
-  "html_url": "https://www.federalregister.gov/documents/2025/10/30/2025-19713/air-plan-approval-ak-regional-haze-plan-for-the-second-implementation-period",
-  "publication_date": "2025-10-30",
-  "title": "Air Plan Approval; AK; Regional Haze Plan for the Second Implementation Period",
-  "type": "Proposed Rule"
- },
- "2025-19812": {
-  "agency_names": "Environmental Protection Agency",
-  "document_number": "2025-19812",
-  "html_url": "https://www.federalregister.gov/documents/2025/11/10/2025-19812/protection-of-stratospheric-ozone-listing-of-substitutes-under-the-significant-new-alternatives",
-  "publication_date": "2025-11-10",
-  "title": "Protection of Stratospheric Ozone: Listing of Substitutes Under the Significant New Alternatives Policy Program in Refrigeration and Air Conditioning and Fire Suppression",
-  "type": "Proposed Rule"
- },
  "2025-19815": {
   "agency_names": "Environmental Protection Agency",
   "document_number": "2025-19815",
@@ -797,6 +781,22 @@
   "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24292/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
   "publication_date": "2026-11-30",
   "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Piebald Madtom",
+  "type": "Proposed Rule"
+ },
+ "2026-24671": {
+  "agency_names": "Commerce Department; Foreign-Trade Zones Board",
+  "document_number": "2026-24671",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24671/foreign-trade-zone-ftz-64-notification-of-proposed-production-activity-sandvik-mining-and",
+  "publication_date": "2026-12-04",
+  "title": "Foreign-Trade Zone (FTZ) 64, Notification of Proposed Production Activity; Sandvik Mining and Construction USA, LLC; (Rotary Drill Rigs); Alachua, Florida",
+  "type": "Notice"
+ },
+ "2026-24689": {
+  "agency_names": "Environmental Protection Agency",
+  "document_number": "2026-24689",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24689/air-plan-approval-missouri-redesignation-of-the-missouri-portion-of-the-st-louis-mo-il-area-to",
+  "publication_date": "2026-12-04",
+  "title": "Air Plan Approval; Missouri; Redesignation of the Missouri portion of the St. Louis, MO-IL Area to Attainment of the 2015 Ozone Standards",
   "type": "Proposed Rule"
  }
 }
