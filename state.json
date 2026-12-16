@@ -1,12 +1,4 @@
 {
- "2025-20402": {
-  "agency_names": "Defense Department; Engineers Corps; Environmental Protection Agency",
-  "document_number": "2025-20402",
-  "html_url": "https://www.federalregister.gov/documents/2025/11/20/2025-20402/updated-definition-of-waters-of-the-united-states",
-  "publication_date": "2025-11-20",
-  "title": "Updated Definition of \u201cWaters of the United States\u201d",
-  "type": "Proposed Rule"
- },
  "2025-20578": {
   "agency_names": "Health and Human Services Department; Centers for Disease Control and Prevention",
   "document_number": "2025-20578",
@@ -797,6 +789,14 @@
   "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
   "publication_date": "2026-12-09",
   "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+  "type": "Rule"
+ },
+ "2026-25447": {
+  "agency_names": "Commerce Department; Industry and Security Bureau",
+  "document_number": "2026-25447",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+  "publication_date": "2026-12-15",
+  "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
   "type": "Rule"
  }
 }
