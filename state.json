@@ -1,12 +1,4 @@
 {
- "2025-20578": {
-  "agency_names": "Health and Human Services Department; Centers for Disease Control and Prevention",
-  "document_number": "2025-20578",
-  "html_url": "https://www.federalregister.gov/documents/2025/11/21/2025-20578/agency-forms-undergoing-paperwork-reduction-act-review",
-  "publication_date": "2025-11-21",
-  "title": "Agency Forms Undergoing Paperwork Reduction Act Review",
-  "type": "Notice"
- },
  "2025-20930": {
   "agency_names": "Nuclear Regulatory Commission",
   "document_number": "2025-20930",
@@ -798,5 +790,13 @@
   "publication_date": "2026-12-15",
   "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
   "type": "Rule"
+ },
+ "2026-25665": {
+  "agency_names": "Health and Human Services Department; Food and Drug Administration",
+  "document_number": "2026-25665",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25665/medical-devices-exemptions-from-premarket-notification-class-ii-devices",
+  "publication_date": "2026-12-17",
+  "title": "Medical Devices; Exemptions From Premarket Notification: Class II Devices",
+  "type": "Notice"
  }
 }
