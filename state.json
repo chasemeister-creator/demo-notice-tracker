@@ -1,12 +1,4 @@
 {
- "2025-22827": {
-  "agency_names": "Consumer Product Safety Commission",
-  "document_number": "2025-22827",
-  "html_url": "https://www.federalregister.gov/documents/2025/12/15/2025-22827/mandatory-toy-safety-standards-requirements-for-neck-floats",
-  "publication_date": "2025-12-15",
-  "title": "Mandatory Toy Safety Standards: Requirements for Neck Floats",
-  "type": "Rule"
- },
  "2025-23316": {
   "agency_names": "Trade Representative, Office of United States; Commerce Department; International Trade Administration",
   "document_number": "2025-23316",
@@ -797,6 +789,14 @@
   "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
   "publication_date": "2026-12-21",
   "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+  "type": "Rule"
+ },
+ "2026-26340": {
+  "agency_names": "Transportation Department; Pipeline and Hazardous Materials Safety Administration",
+  "document_number": "2026-26340",
+  "html_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+  "publication_date": "2026-12-28",
+  "title": "Hazardous Materials: Harmonization With International Standards",
   "type": "Rule"
  }
 }
